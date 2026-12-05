@@ -271,7 +271,7 @@ if (currentPath.includes('contact')) {
           <span class="contact-method-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
-      <div class="contact-hours"><span class="hours-indicator" aria-hidden="true"></span><span><small>ADVISORY HOURS</small><strong>Monday – Saturday</strong><span>9:00 AM – 7:00 PM</span></span></div>
+      <div class="contact-hours"><span class="hours-indicator" aria-hidden="true"></span><span><small>ADVISORY HOURS</small><strong>Monday – Saturday</strong><span>10:00 AM - 7:30 PM</span></span></div>
       <div class="contact-next">
         <h3>What happens next?</h3>
         <ol><li><span>01</span>We review your enquiry</li><li><span>02</span>An advisor follows up</li><li><span>03</span>We help you compare your options</li></ol>
