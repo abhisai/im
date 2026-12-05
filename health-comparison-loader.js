@@ -357,7 +357,7 @@
               <span class="cmp-pill pill-${consumA.type}">${consumA.label}</span>
               <span class="cmp-pill pill-${restoreA.type}">${restoreA.label}</span>
             </div>
-            <a class="btn btn-outline cmp-enquire-btn" href="https://wa.me/918125252378?text=${encodeURIComponent(`Hi InsuranceMentors, I want to review ${planA.company} - ${planA.product}. Please help me with quotes and brochure details.`)}" target="_blank" rel="noopener">
+            <a class="btn btn-outline cmp-enquire-btn" href="https://wa.me/919705143454?text=${encodeURIComponent(`Hi InsuranceMentors, I want to review ${planA.company} - ${planA.product}. Please help me with quotes and brochure details.`)}" target="_blank" rel="noopener">
               Discuss ${escapeHtml(planA.product)} on WhatsApp →
             </a>
           </div>
@@ -373,7 +373,7 @@
               <span class="cmp-pill pill-${consumB.type}">${consumB.label}</span>
               <span class="cmp-pill pill-${restoreB.type}">${restoreB.label}</span>
             </div>
-            <a class="btn btn-outline cmp-enquire-btn" href="https://wa.me/918125252378?text=${encodeURIComponent(`Hi InsuranceMentors, I want to review ${planB.company} - ${planB.product}. Please help me with quotes and brochure details.`)}" target="_blank" rel="noopener">
+            <a class="btn btn-outline cmp-enquire-btn" href="https://wa.me/919705143454?text=${encodeURIComponent(`Hi InsuranceMentors, I want to review ${planB.company} - ${planB.product}. Please help me with quotes and brochure details.`)}" target="_blank" rel="noopener">
               Discuss ${escapeHtml(planB.product)} on WhatsApp →
             </a>
           </div>

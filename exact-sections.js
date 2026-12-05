@@ -68,7 +68,7 @@ textNodes.forEach(node => { node.nodeValue = node.nodeValue.replace(removedInsur
 document.querySelectorAll('.reasons p').forEach(node => { if (node.textContent.includes('HDFC') || node.textContent.trim().startsWith(',')) node.textContent = 'We compare leading insurance providers to help you choose with confidence.'; });
 const adviceLink = document.querySelector('.nav-cta');
 if (adviceLink) {
-  adviceLink.href = 'https://wa.me/918125252378?text=Hi%20Team%2C%20looking%20for%20insurance%20advice%20';
+  adviceLink.href = 'https://wa.me/919705143454?text=Hi%20InsuranceMentors%2C%20I'm%20looking%20for%20free%20insurance%20guidance.%20Could%20you%20help%20me%20find%20a%20plan%20that%20suits%20my%20needs%3F';
   adviceLink.target = '_blank';
   adviceLink.rel = 'noopener';
 }
@@ -260,14 +260,14 @@ if (currentPath.includes('contact')) {
       <h2>Real people.<br><em>Clear answers.</em></h2>
       <p class="contact-intro">Choose the way that feels easiest. We’re here to help you understand your options.</p>
       <div class="contact-methods">
-        <a class="contact-method" href="https://wa.me/918125252378" target="_blank" rel="noopener">
+        <a class="contact-method" href="https://wa.me/919705143454" target="_blank" rel="noopener">
           <span class="contact-method-icon" aria-hidden="true">WA</span>
-          <span><small>WHATSAPP</small><strong>+91 81252 52378</strong><span>Usually replies within 2 hours</span></span>
+          <span><small>WHATSAPP</small><strong>+91 97051 43454</strong><span>Usually replies within 2 hours</span></span>
           <span class="contact-method-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="contact-method" href="mailto:insurancementors.support@gmail.com">
+        <a class="contact-method" href="mailto:support@insurancementors.in">
           <span class="contact-method-icon contact-method-icon-light" aria-hidden="true">@</span>
-          <span><small>EMAIL</small><strong>Send us an email</strong><span>insurancementors.support@gmail.com</span></span>
+          <span><small>EMAIL</small><strong>Send us an email</strong><span>support@insurancementors.in</span></span>
           <span class="contact-method-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
